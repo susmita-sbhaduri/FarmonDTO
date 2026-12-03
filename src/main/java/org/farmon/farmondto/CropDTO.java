@@ -21,7 +21,7 @@ public class CropDTO implements Serializable {
     private String harvestName;
     private String totalStock;
     private String startDate;
-    private String endDate;
+//    private String endDate;
 
     public String getCropId() {
         return cropId;
@@ -55,13 +55,13 @@ public class CropDTO implements Serializable {
         this.startDate = startDate;
     }
 
-    public String getEndDate() {
-        return endDate;
-    }
-
-    public void setEndDate(String endDate) {
-        this.endDate = endDate;
-    }
+//    public String getEndDate() {
+//        return endDate;
+//    }
+//
+//    public void setEndDate(String endDate) {
+//        this.endDate = endDate;
+//    }
 
     public String getId() {
         return id;
